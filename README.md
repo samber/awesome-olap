@@ -250,6 +250,7 @@ Non real-time SQL queries executed against a large database can be processed loc
 These SQL engines execute distributed queries over very large datasets across a cluster. Many support ANSI SQL or ANSI-SQL-like interfaces. Some can also act as federated query engines, querying across heterogeneous data sources.
 
 - [Apache Spark SQL](https://spark.apache.org/sql/) - Distributed SQL query engine that sit on top of Spark.
+- [Contrast Lakeserve](https://github.com/contrastdata/lakeserve) - Ultrafast, realtime SQL engine for open tables (Apache Iceberg). Faster than ClickHouse, DuckDB and Snowflake.
 - [Dremio](https://www.dremio.com/) - SQL lakehouse platform providing a semantic layer and query acceleration on top of data lakes, now part of SAP.
 - [ksql](https://ksqldb.io/) - SQL interface for Kafka.
 - [PrestoDB](https://prestodb.io/) - Distributed SQL query engine.
