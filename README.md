@@ -78,6 +78,7 @@ The following columnar databases use a [shared-nothing architecture](https://en.
 - [Apache HBase](https://hbase.apache.org/) - Distributed, wide-column NoSQL database on top of HDFS, modeled after Google Bigtable.
 - [Apache Pinot](https://pinot.apache.org/) - Distributed OLAP datastore for user-facing real-time analytics, designed for low-latency queries at high concurrency.
 - [ClickHouse](https://clickhouse.com) - Column-oriented DBMS for online analytical processing, capable of processing billions of rows per second.
+- [Databend](https://github.com/databendlabs/databend) - Open-source cloud data warehouse written in Rust that keeps data on S3-compatible object storage and scales compute separately, for SQL analytics without managing local disks.
 - [StarRocks](https://www.starrocks.io/) - MPP OLAP database with vectorized execution engine, optimized for real-time analytics and high-concurrency workloads.
 
 ### Search engines
@@ -117,6 +118,7 @@ Fully managed cloud data warehouses trade self-hosted operational overhead for e
 
 - [AWS Redshift](https://aws.amazon.com/redshift/) - Fully managed petabyte-scale data warehouse on AWS.
 - [Azure Synapse Analytics](https://azure.microsoft.com/en-us/products/synapse-analytics) - Unified analytics service combining data integration, warehousing, and big data on Azure.
+- [Databend Cloud](https://www.databend.com/databend-cloud/) - Managed Databend service with pay-as-you-go pricing, storing data on object storage and scaling compute warehouses independently of storage.
 - [Databricks](https://www.databricks.com/) - Lakehouse platform combining data warehousing and ML, built on Delta Lake and Apache Spark.
 - [Firebolt](https://www.firebolt.io/) - Cloud-native OLAP warehouse engineered for sub-second query performance at scale, acquired by MongoDB in 2026.
 - [Google BigQuery](https://cloud.google.com/bigquery) - Serverless, pay-as-you-go data warehouse with built-in ML and BI capabilities.
