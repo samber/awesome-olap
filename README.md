@@ -85,6 +85,7 @@ The following columnar databases use a [shared-nothing architecture](https://en.
 Search engines complement OLAP systems for full-text search and log analytics use cases, where keyword relevance and inverted indexes matter more than aggregate query performance.
 
 - [Elasticsearch](https://www.elastic.co/) - Search and analytics engine based on Apache Lucene.
+- [Infino](https://github.com/infino-ai/infino) - Embedded full-text, vector, hybrid and SQL search over Parquet files on object storage or local disk.
 - [Meilisearch](https://www.meilisearch.com/) - Open source search engine, that aims to be a ready-to-go solution.
 - [OpenSearch](https://opensearch.org/) - Apache 2.0 fork of Elasticsearch.
 - [Quickwit](https://quickwit.io/) - Search engine on top of object storage, using shared-everything architecture.
