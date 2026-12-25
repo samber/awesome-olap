@@ -282,6 +282,7 @@ The popular acronym for Extracting, Transforming and Loading data (also called d
 
 Business intelligence and visualization tools sit on top of OLAP databases, enabling analysts to explore data, build dashboards, and share insights without writing SQL.
 
+- [Alephgrid](https://alephgrid.dev) - Open-source spreadsheet on DuckDB that opens CSV, Parquet and Postgres tables with millions of rows in one grid, with spreadsheet formulas over whole columns, for analysts who work in a sheet.
 - [Apache Superset](https://superset.apache.org/) - Open-source business intelligence platform with a rich SQL editor, drag-and-drop chart builder, and support for 40+ data sources.
 - [Grafana](https://grafana.com/) - Open-source observability and analytics platform for visualizing metrics, logs, and traces; widely used with time-series and OLAP backends.
 - [Metabase](https://www.metabase.com/) - Open-source BI tool focused on ease of use, letting non-technical users explore data and build dashboards without SQL.
