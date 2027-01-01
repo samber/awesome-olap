@@ -254,6 +254,7 @@ These SQL engines execute distributed queries over very large datasets across a 
 - [Dremio](https://www.dremio.com/) - SQL lakehouse platform providing a semantic layer and query acceleration on top of data lakes, now part of SAP.
 - [ksql](https://ksqldb.io/) - SQL interface for Kafka.
 - [PrestoDB](https://prestodb.io/) - Distributed SQL query engine.
+- [QueryFlux](https://github.com/lakeops-org/queryflux) - SQL proxy that routes queries across Trino, StarRocks, ClickHouse and other engines, for teams that run more than one.
 - [Trino](https://trino.io/) - Distributed SQL query engine. Fork of PrestoDB.
 
 ## Scheduler
