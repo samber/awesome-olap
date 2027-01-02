@@ -277,6 +277,7 @@ The popular acronym for Extracting, Transforming and Loading data (also called d
 - [Census](https://www.getcensus.com/) - Reverse ETL platform for syncing data warehouse data to CRMs, ad tools, and other SaaS, now part of Fivetran.
 - [dbt](https://www.getdbt.com/) - SQL-based transformation framework that runs inside your warehouse; the standard tool for the T in ELT.
 - [Debezium](https://debezium.io/) - Open-source CDC (Change Data Capture) platform that streams row-level changes from databases like PostgreSQL, MySQL, and MongoDB into Kafka and downstream systems.
+- [Rivet](https://github.com/rivet-lab/rivet) - Open-source CLI that copies operational databases into BigQuery, Snowflake or ClickHouse through Parquet files, for scheduled batch or CDC loads without a running service.
 - [RudderStack](https://www.rudderstack.com/) - Customer Data Platform providing a pipeline between a tracking plan, event transformation, and destination tools.
 
 ## BI & Visualization
